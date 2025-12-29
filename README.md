@@ -1,5 +1,5 @@
 # Values and Variables in JavaScript
-Simple JavaScript example for learning values & variables
+Simple JavaScript example for learning values & variables like let, const, var, and basic operators
 
 ## 📂 Coding Structure
 
@@ -23,6 +23,18 @@ x++; // x = x + 1
 x--;
 x--;
 console.log(x);
+
+const now = 2037;
+const ageDarwin = 2037 - 1989;
+const ageAbigail = 2037 - 2019;
+console.log(now - 1989 > now - 2019);
+
+let x, y;
+x = y = 25 - 10 - 5;
+console.log(x, y);
+
+const averageAge = (ageDarwin + ageAbigail) / 2;
+console.log(ageDarwin, ageAbigail, averageAge);
 
 ## Notes
 Personal learning project
